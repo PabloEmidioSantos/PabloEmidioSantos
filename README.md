@@ -73,11 +73,11 @@ Por isso, estou em busca de oportunidades como estagiário ou jovem aprendiz na 
 
 ##                              🔥 projetos em destaque
 
-🔹 **<a href="https://emidiomidisize2026.netlify.app" style="text-decoration: none;">Emidio Midi Size</a>**  
-→ Emidio Midi Size é um site desenvolvido para a apresentação de roupas feitas artesanalmente, focado na exposição de modelos e inspiração para novos clientes. Atualmente emn Desenvolvimento  
+🔹 **<a href="https://rhizam.vercel.app/" style="text-decoration: none;">Rhizam</a>**  
+→ Rhizam, é uma empresa de médio porte feita para comercias B2B. Me contataram para fazer o site deles com banco de dados e hospedagem.  
 
-🔹 **<a href="https://loveplayer.netlify.app/" style="text-decoration: none;">Love-Player<a/>**  
-→ Site de player de músicas com minhas faixas favoritas, desenvolvido para uso no dia a dia durante o trabalho.  
+🔹 **<a href="https://www.storyphoto.com.br/" style="text-decoration: none;">Story Fotos<a/>**  
+→ Um site de apresentação da Sotyo Foto, assim clientes podem fazer reservas de eventos, consultar preços oficiais, e falar diretamente com a equipe.  
 
 🔹 **<a href="https://espacotalentos.netlify.app/" style="text-decoration: none;">Espaço e Talentos<a/>**  
 → Projeto de site para o Espaço e Talentos, desenvolvido com foco em design responsivo e usabilidade. Inclui apresentação do espaço, galeria de imagens e interações básicas em JavaScript. 
