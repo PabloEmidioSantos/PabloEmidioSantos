@@ -30,7 +30,7 @@ Por isso, estou em busca de oportunidades como estagiário ou jovem aprendiz na 
 
 ### 💻 linguagens
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,cs,c,js" />
+  <img src="https://skillicons.dev/icons?i=java,python,cs,c,js,lua" />
 </div>
 
 ###                             ⚙️ back-end & frameworks
@@ -40,12 +40,12 @@ Por isso, estou em busca de oportunidades como estagiário ou jovem aprendiz na 
 
 ###                             🗄️ banco de dados
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,mariadb" />
 </div>
 
 ###                             🌐 front-end
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css" />
+  <img src="https://skillicons.dev/icons?i=html,css,react" />
 </div>
 ---
 
@@ -85,9 +85,9 @@ Por isso, estou em busca de oportunidades como estagiário ou jovem aprendiz na 
 ---
 
 ##                              🧠 atualmente aprendendo
-- APIs REST
-- Segurança básica (auth, validação)
-- Estruturação de projetos profissionais
+- Hardewere
+- Redes
+- Cybersegurança (Kali-Linux)
 
 ---
 
